@@ -6,7 +6,7 @@ Initial screening of CACHE-2 and AViDD2204 compounds led to the identification o
 This followed soaking of an expansion based on Z4322654631 and Z4582032141. This soaking led to the identification of new compounds that bound in a similar pose.
 
  
-![image](https://github.com/user-attachments/assets/2c5dda0e-58ba-423f-8ce2-2cbf38283390)
+![image](https://github.com/user-attachments/assets/22de1486-7bf4-4590-8fb1-bdd412f21ce0)
 
 
 Considering the compounds were trans-racemates, next, we carried out SFC-guided isolation of the racemic mixture of RA-0205665 and subjected the two enantiomers to soaking. Excitingly enough, we were able to see that one of the enantiomers showed soaking but not the other one.
