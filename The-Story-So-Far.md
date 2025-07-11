@@ -18,5 +18,6 @@ Now we are interested in:
 1- identifying the absolute stereochemistry of the enantiomer that binds to nsp13, and 
 2- develop an efficient chiral resolution method for isolating of the intermediate shown below for creating next expansion of enantiopure compounds.
 
-![image](https://github.com/user-attachments/assets/5b8f6d74-e791-491c-aaf5-8cdc3930a288)
+![image](https://github.com/user-attachments/assets/17abb4ef-5d32-40bd-b219-7431e263c942)
  
+
