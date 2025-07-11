@@ -11,7 +11,7 @@ This followed soaking of an expansion based on Z4322654631 and Z4582032141. This
 
 Considering the compounds were trans-racemates, next, we carried out SFC-guided isolation of the racemic mixture of RA-0205665 and subjected the two enantiomers to soaking. Excitingly enough, we were able to see that one of the enantiomers showed soaking but not the other one.
 
-![image](https://github.com/user-attachments/assets/1849ac0b-ad55-4494-b78c-1d36d7a6dfff)
+![image](https://github.com/user-attachments/assets/18a5b5d4-f7db-4c42-bc8d-f4c4f69bf940)
 
 
 Now we are interested in:
